@@ -1,0 +1,22 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="course" class="com.klu.Course">
+        <property name="courseName" value="Spring Framework"/>
+        <property name="duration" value="6"/>
+    </bean>
+
+    <bean id="student" class="com.klu.Student">
+        <property name="id" value="101"/>
+        <property name="name" value="Rama"/>
+        <property name="fee" value="25000"/>
+        <property name="active" value="true"/>
+        <property name="age" value="22"/>
+        <property name="marks" value="89.5"/>
+        <property name="course" ref="course"/>
+    </bean>
+
+</beans>
